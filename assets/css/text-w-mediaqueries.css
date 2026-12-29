@@ -527,7 +527,7 @@ sup {
         margin-bottom: 27px;    }
     
     #aboutoverview {
-        float: right;
+        /* float: right; */ /* COMMENTING OUT BECAUSE IT CAUSED THIS TEXT TO NOT TOP-ALIGN WITH PROFILE PIC FOR SOME REASON */
         margin-top: -13px;
         margin-bottom: -8px;
         display: inline-block;
