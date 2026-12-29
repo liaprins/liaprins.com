@@ -291,47 +291,68 @@
     #bodysub {
         margin: 78.073px auto 104.25px auto;    }
 
+    /* vvv Since the text is not displaying correctly, removing the styles for wider screens for About section for now vvv */
+    
+    /*
     #photogroup {
+    */
         /* display: inline-block; */
         /* padding-bottom: calc(23px * 1.5); */    /* TEST!!! */
         /* padding-bottom: 27px; */
+    /*
         margin-bottom: 15px;
         display: inline-block;
         vertical-align: top;    }
+    */
 
+    /*
     #mobilepic {
+    */
         /*
         display: inline-block;
         vertical-align: top;
         */
+    /*
         margin-top: 0;
-        height: calc(254.828px - 4.42px);    /* match width/height of project tile image */
+        height: calc(254.828px - 4.42px); */   /* match width/height of project tile image */
+    /*
         width: calc(254.828px - 4.42px);
         background-size: calc(254.828px - 4.42px) calc(254.828px - 4.42px);
         background-image: url('../images/sitewide/lia.jpg');    }
+    */
 
-    #email /*,
+    /* 
+    #email
+    */
+    /*,
     #resume */ {
+    /*
         display: block;
         color: black;
         margin-top: -14px;
         margin-left: 0;     }
+    */
 
+    /*
     #firstcontactpipe {
         display: none;    }
 
     #resume {
-        line-height: 2.45;    }    /* aligning bottom of "resume" text perfectly with a line of bio text */
+        line-height: 2.45;    } */   /* aligning bottom of "resume" text perfectly with a line of bio text */
 
     /*
     .contactpipe {
         display: none;    }
     */
 
+    /*
     #instagram {
+    */
         /* display: block; */
         /* margin: 7.5px 0 3.5px 0;*/
+    /*
         margin-left: 0;    }
+    */
 
     .projecttile {
         height: calc(254.828px - 4.42px);    /* 7.3/28cols (at 973 screenwidth equivalent) - thin margin */
